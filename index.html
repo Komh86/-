@@ -113,11 +113,30 @@ input[type=file]{max-width:100%}
 .login-card input{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px 12px;background:var(--bg);margin-bottom:10px}
 .login-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
 
+.it.pk{grid-template-columns:auto minmax(0,1.1fr) minmax(0,1.5fr) minmax(0,.8fr) auto;cursor:pointer}
+.it.pk:hover{background:var(--surface2)}
+.it.pk.done{background:color-mix(in srgb,var(--ok) 11%,transparent)}
+.ck{width:22px;height:22px;accent-color:var(--ok);cursor:pointer;margin:0}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-left:6px;border:1px solid var(--line);color:var(--muted)}
+.chip.ok{border-color:var(--ok);color:var(--ok)}.chip.wn{border-color:var(--warn);color:var(--warn);background:var(--warn-bg)}
+.open-btn{border:0;background:none;padding:0;text-align:left;cursor:pointer}
+.syncbar{font-size:13px;padding:8px 12px;border-radius:8px;background:var(--surface2);display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.syncbar.bad{background:var(--warn-bg);color:var(--warn)}
+.dlg{width:min(100%,520px);max-height:92vh;overflow:auto;display:grid;gap:12px}
+.dlg dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0}.dlg dt{color:var(--muted)}.dlg dd{margin:0;font-weight:500}
+.dlg input[type=text],.dlg textarea{width:100%;min-width:0;border:1px solid var(--line);border-radius:8px;padding:9px;background:var(--bg);color:var(--ink);font:inherit;margin:0}
+.big{display:flex;gap:10px;align-items:center;font-weight:700;border:1px solid var(--line);border-radius:10px;padding:12px}
+.big input{flex:0 0 auto;width:22px;height:22px;margin:0;padding:0;min-width:0}
+td.pc small{color:var(--muted)}td.pc.full{color:var(--ok)}
+.psum{margin:-4px 0 10px;font-size:15px}.psum b{font-size:20px}
+.bar{display:inline-block;width:56px;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);margin-right:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+@media (max-width:720px){.it.pk{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"c s q" "c p d"}.it.pk .ck{grid-area:c}}
+
 </style>
 <div id="root"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script id="seed" type="application/json">{"records":[{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":2160},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":2160},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-27","src":"감자밭","dt":"아워박스","q":2880},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":2880},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":2400},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":4400},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":2800},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-27","src":"감자밭","dt":"아워박스","q":4000},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":3200},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-12-31","src":"감자밭","dt":"아워박스","q":3200},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":3200},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":4000},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":360},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2026-12-31","src":"감자밭","dt":"아워박스","q":1080},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1800},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-11-03","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-11-10","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-11-17","src":"감자밭","dt":"3PL 한스FNL","q":720},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-12-02","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-12-22","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2027-01-12","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-11-10","src":"감자밭","dt":"3PL 한스FNL","q":600},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-11-17","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-11-24","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-12-02","src":"감자밭","dt":"3PL 한스FNL","q":1680},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-12-22","src":"감자밭","dt":"3PL 한스FNL","q":240},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2027-01-12","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2027-01-19","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2027-01-26","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":14400},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2026-12-31","src":"감자밭","dt":"아워박스","q":9600},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":14400},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2027-01-29","src":"감자밭","dt":"아워박스","q":14400},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":2160},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":720},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-27","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":720},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-29","src":"감자밭","dt":"아워박스","q":720},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2026-11-03","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2026-11-10","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2026-11-17","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2027-01-19","src":"감자밭","dt":"3PL 한스FNL","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":360},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":2880},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":1440},{"p":"토마토바질감자빵","s":"토마토바질감자빵 6개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":900},{"p":"토마토바질감자빵","s":"토마토바질감자빵 6개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":900},{"p":"토마토바질감자빵","s":"토마토바질감자빵 6개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":900},{"p":"새참","s":"삼색 새참 패키지","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":960},{"p":"새참","s":"삼색 새참 패키지","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":960},{"p":"새참","s":"삼색 새참 패키지","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":480},{"p":"새참","s":"삼색 새참 패키지","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"새참","s":"삼색 새참 패키지","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"새참","s":"삼색 새참 패키지","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":960},{"p":"고르곤졸라감자빵","s":"고르곤졸라감자빵 6개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":1800},{"p":"고르곤졸라감자빵","s":"고르곤졸라감자빵 6개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":1800},{"p":"고르곤졸라감자빵","s":"고르곤졸라감자빵 6개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":900},{"p":"초당옥수수빵","s":"초당옥수수빵 5개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":1440},{"p":"초당옥수수빵","s":"초당옥수수빵 5개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"해리포터 패키지","s":"해리포터패키지","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":3000}],"meta":{"file":"26.12.17_재고_기준_생산계획_입력용_v19_26.12.18.xlsx","updated":"2026-12-18 13:55"}}</script>
+<script id="seed" type="application/json">{"records":[{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":2160},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":2160},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-11-27","src":"감자밭","dt":"아워박스","q":2880},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":2880},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 5개입","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":2400},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":4400},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":2800},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-11-27","src":"감자밭","dt":"아워박스","q":4000},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":3200},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2026-12-31","src":"감자밭","dt":"아워박스","q":3200},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":3200},{"p":"아워박스 감자빵","s":"감자빵 10개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":4000},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":360},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2026-12-31","src":"감자밭","dt":"아워박스","q":1080},{"p":"아워박스 감자빵","s":"100g 8개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1800},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-11-03","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-11-10","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-11-17","src":"감자밭","dt":"3PL 한스FNL","q":720},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-12-02","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2026-12-22","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 감자빵","s":"80g감자빵 5개입","d":"2027-01-12","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-11-10","src":"감자밭","dt":"3PL 한스FNL","q":600},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-11-17","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-11-24","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-12-02","src":"감자밭","dt":"3PL 한스FNL","q":1680},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2026-12-22","src":"감자밭","dt":"3PL 한스FNL","q":240},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2027-01-12","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2027-01-19","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"80g감자빵 8개입","d":"2027-01-26","src":"감자밭","dt":"3PL 한스FNL","q":1920},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":14400},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2026-12-31","src":"감자밭","dt":"아워박스","q":9600},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":14400},{"p":"아워박스 감자빵","s":"바로먹는감자빵 80g 1개입","d":"2027-01-29","src":"감자밭","dt":"아워박스","q":14400},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":2160},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":720},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-11-27","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":720},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 고구마","s":"고구마빵 4개입","d":"2027-01-29","src":"감자밭","dt":"아워박스","q":720},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2026-11-03","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2026-11-10","src":"감자밭","dt":"3PL 한스FNL","q":3600},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2026-11-17","src":"감자밭","dt":"3PL 한스FNL","q":2880},{"p":"아워박스 고구마","s":"고구마빵 70g 5개입","d":"2027-01-19","src":"감자밭","dt":"3PL 한스FNL","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":360},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-11-20","src":"감자밭","dt":"아워박스","q":2880},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":3600},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":1440},{"p":"아워박스 치즈빵","s":"치즈감자빵 5개입","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":1440},{"p":"토마토바질감자빵","s":"토마토바질감자빵 6개입","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":900},{"p":"토마토바질감자빵","s":"토마토바질감자빵 6개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":900},{"p":"토마토바질감자빵","s":"토마토바질감자빵 6개입","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":900},{"p":"새참","s":"삼색 새참 패키지","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":960},{"p":"새참","s":"삼색 새참 패키지","d":"2026-12-04","src":"감자밭","dt":"아워박스","q":960},{"p":"새참","s":"삼색 새참 패키지","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":480},{"p":"새참","s":"삼색 새참 패키지","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"새참","s":"삼색 새참 패키지","d":"2027-01-08","src":"감자밭","dt":"아워박스","q":1440},{"p":"새참","s":"삼색 새참 패키지","d":"2027-01-22","src":"감자밭","dt":"아워박스","q":960},{"p":"고르곤졸라감자빵","s":"고르곤졸라감자빵 6개입","d":"2026-11-06","src":"감자밭","dt":"아워박스","q":1800},{"p":"고르곤졸라감자빵","s":"고르곤졸라감자빵 6개입","d":"2026-12-11","src":"감자밭","dt":"아워박스","q":1800},{"p":"고르곤졸라감자빵","s":"고르곤졸라감자빵 6개입","d":"2027-01-15","src":"감자밭","dt":"아워박스","q":900},{"p":"초당옥수수빵","s":"초당옥수수빵 5개입","d":"2026-11-13","src":"감자밭","dt":"아워박스","q":1440},{"p":"초당옥수수빵","s":"초당옥수수빵 5개입","d":"2026-12-18","src":"감자밭","dt":"아워박스","q":1440},{"p":"해리포터 패키지","s":"해리포터패키지","d":"2026-12-24","src":"감자밭","dt":"아워박스","q":3000}],"meta":{"file":"26.12.21_재고_기준_생산계획_입력용_v20_26.12.22.xlsx","updated":"2026-12-24 13:48"}}</script>
 <script id="app-js">
 (function(){
 "use strict";
@@ -264,42 +283,46 @@ function shell(){
   root.innerHTML=
   '<div class="wrap">'+
   '<header class="top"><div><h1>'+esc(TITLE)+'</h1><p>제품별 입고 예정 수량을 월별·SKU별·일정별로 확인합니다.</p></div>'+
-  '<div class="hright"><span class="mode-pill" id="modePill">● 뷰어 모드</span><div class="stamp num" id="stamp"></div><button class="btn primary" id="modeBtn">관리자 전환</button><button class="btn" id="upBtn" hidden>엑셀 업로드</button></div></header>'+
+  '<div class="hright"><span class="mode-pill" id="modePill">● 뷰어 모드</span><div class="stamp num" id="stamp"></div><button class="btn primary" id="modeBtn">로그인</button><button class="btn" id="upBtn" hidden>엑셀 업로드</button></div></header>'+
   '<section id="uploadSlot"></section>'+
+  '<section id="syncSlot"></section>'+
   '<section id="nextSlot"></section>'+
   '<section class="kpis" id="kpis"></section>'+
   '<section class="filters" id="filters"></section>'+
   '<section class="panel"><h2>일별 입고량</h2><div class="chartbox"><canvas id="cv" role="img" aria-label="일별 입고량 막대 차트"></canvas></div><div class="legend" id="legend"></div></section>'+
   '<section class="panel"><h2>월별 · SKU별 입고량</h2><div class="tablewrap" id="matrix"></div></section>'+
-  '<section class="panel"><h2>입고 일정</h2><div class="days" id="days"></div></section>'+
+  '<section class="panel"><h2>월별 · SKU별 포장 완료</h2><div id="packed"></div></section>'+
+  '<section class="panel"><h2>입고 일정 · 포장 체크</h2><p style="margin:-4px 0 10px;color:var(--muted);font-size:13px">품목을 누르면 상세 내용이 나옵니다. 포장 체크는 로그인 후 가능합니다. <label style="margin-left:8px"><input type="checkbox" id="only"> 미포장만 보기</label></p><div class="days" id="days"></div></section>'+
   '</div>';
   document.getElementById("upBtn").addEventListener("click",function(){if(canEdit)showUpload()});
-  document.getElementById("modeBtn").addEventListener("click",function(){if(canEdit){setMode(false)}else{showLogin()}});
+  document.getElementById("modeBtn").addEventListener("click",function(){if(canPack()){setRole("")}else{showLogin()}});
+  document.getElementById("only").addEventListener("change",function(e){packOnly=e.target.checked;renderDays()});
   renderMode();
 }
 function renderMode(){
   var pill=document.getElementById("modePill"),btn=document.getElementById("modeBtn"),up=document.getElementById("upBtn");
   if(!pill||!btn||!up)return;
-  pill.textContent=canEdit?"● 관리자 모드":"● 뷰어 모드";
-  pill.className=canEdit?"mode-pill admin":"mode-pill";
-  btn.textContent=canEdit?"뷰어 모드 전환":"관리자 전환";
+  pill.textContent=canEdit?"● 관리자 모드":canPack()?"● 포장관리자 모드":"● 뷰어 모드";
+  pill.className=canPack()?"mode-pill admin":"mode-pill";
+  btn.textContent=canPack()?"로그아웃":"로그인";
   up.hidden=!canEdit;
 }
-function setMode(admin){
-  canEdit=!!admin;
-  renderMode();
-  if(!canEdit)document.getElementById("uploadSlot").innerHTML="";
+function setRole(pw){
+  rolePw=pw;role=roleOf(pw);canEdit=role==="admin";
+  try{if(canPack())sessionStorage.setItem(RKEY,pw);else sessionStorage.removeItem(RKEY)}catch(e){}
+  renderMode();renderNext();renderDays();
+  if(!canEdit){pending=null;document.getElementById("uploadSlot").innerHTML=""}
 }
 function showLogin(){
   if(document.getElementById("loginBackdrop"))return;
   var el=document.createElement("div");
   el.className="login-backdrop";el.id="loginBackdrop";
-  el.innerHTML='<div class="login-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><h2 id="loginTitle">관리자 인증</h2><p>관리자 비밀번호를 입력해 주세요.</p><input id="adminPw" type="password" inputmode="numeric" autocomplete="off" placeholder="비밀번호" maxlength="32"><div id="loginError" class="msg err" hidden>비밀번호가 일치하지 않습니다.</div><div class="login-actions"><button class="btn" id="loginCancel" type="button">취소</button><button class="btn primary" id="loginSubmit" type="button">확인</button></div></div>';
+  el.innerHTML='<div class="login-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><h2 id="loginTitle">로그인</h2><p>관리자 또는 포장관리자 비밀번호를 입력해 주세요.</p><input id="adminPw" type="password" inputmode="numeric" autocomplete="off" placeholder="비밀번호" maxlength="32"><div id="loginError" class="msg err" hidden>비밀번호가 일치하지 않습니다.</div><div class="login-actions"><button class="btn" id="loginCancel" type="button">취소</button><button class="btn primary" id="loginSubmit" type="button">확인</button></div></div>';
   document.body.appendChild(el);
   var input=document.getElementById("adminPw");
   function close(){el.remove()}
   function submit(){
-    if(input.value==="0821"){close();setMode(true)}
+    if(roleOf(input.value)!=="viewer"){close();setRole(input.value)}
     else{document.getElementById("loginError").hidden=false;input.select()}
   }
   document.getElementById("loginCancel").addEventListener("click",close);
@@ -376,14 +399,117 @@ function renderMatrix(){
   h+='<tr class="tot"><td>전체 합계</td>'+cols.map(function(m){return '<td class="num">'+nf(tot[m])+'</td>'}).join("")+(cols.length>1?'<td class="num">'+nf(grand)+'</td>':'')+'</tr></tbody></table>';
   document.getElementById("matrix").innerHTML=h;
 }
+
+/* ---------- 포장 완료 ---------- */
+// 여러 사람이 같은 기록을 보려면 구글 Apps Script 웹 앱 주소(…/exec)를 아래 따옴표 안에 넣으세요.
+var SYNC_URL="";
+var PKEY="inbound-pack-v1",RKEY="inbound-role";
+var ADMIN_PW="0821",PACK_PW="1716";
+var role="viewer",rolePw="";
+var pack={},packOnly=false,syncMsg="",syncBad=false,dayOpen={};
+try{pack=JSON.parse(localStorage.getItem(PKEY)||"{}")||{}}catch(e){}
+function rid(r){return [r.d,r.p,r.s,r.dt,r.src].join("|")}
+function prec(r){return pack[rid(r)]||{done:false,by:"",memo:""}}
+function store(){try{localStorage.setItem(PKEY,JSON.stringify(pack))}catch(e){return false}return true}
+function roleOf(pw){return pw===ADMIN_PW?"admin":pw===PACK_PW?"packer":"viewer"}
+function canPack(){return role!=="viewer"}
+try{rolePw=sessionStorage.getItem(RKEY)||""}catch(e){}
+role=roleOf(rolePw);canEdit=role==="admin";
+function renderSync(){
+  var el=document.getElementById("syncSlot");if(!el)return;
+  var text=SYNC_URL?(syncMsg||"공유 저장소를 확인하는 중입니다."):"포장 기록은 이 기기의 브라우저에만 저장됩니다. 다른 사람에게는 보이지 않습니다.";
+  el.innerHTML='<div class="syncbar'+(syncBad?" bad":"")+'"><span>'+esc(text)+'</span>'+(SYNC_URL?'<button class="btn" id="resync" type="button">새로고침</button>':'')+'</div>';
+  var b=document.getElementById("resync");if(b)b.onclick=function(){pull()};
+}
+function call(body){
+  return fetch(SYNC_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)})
+    .then(function(r){return r.json()}).then(function(j){if(!j.ok){if(j.error==="key"){throw new Error("구글 시트 쪽 비밀번호가 맞지 않습니다.")}throw new Error(j.error||"저장소 오류")}return j});
+}
+function pull(){
+  if(!SYNC_URL)return;
+  call({action:"list"}).then(function(j){
+    pack=j.items||{};store();syncBad=false;var n=new Date();syncMsg="공유 기록 "+pad(n.getHours())+":"+pad(n.getMinutes())+" 기준";renderSync();renderNext();renderDays();renderPacked();
+  }).catch(function(e){syncBad=true;syncMsg="공유 기록을 불러오지 못했습니다. "+(e.message||"");renderSync()});
+}
+function save(id,rec){
+  var p;
+  if(!canPack())return Promise.reject(new Error("포장관리자 또는 관리자 로그인이 필요합니다."));
+  if(SYNC_URL){p=call({key:rolePw,action:"save",id:id,rec:rec})}
+  else p=Promise.resolve();
+  return p.then(function(){var old=pack[id];pack[id]=rec;if(!store()&&!SYNC_URL){pack[id]=old;throw new Error("이 브라우저에서는 저장할 수 없습니다. 시크릿 모드를 끄고 다시 시도해 주세요.")}renderNext();renderDays();renderPacked()});
+}
+function stampNow(){var n=new Date();return ymd(n)+" "+pad(n.getHours())+":"+pad(n.getMinutes())}
+function withDone(rec,r,done){
+  var o=JSON.parse(JSON.stringify(rec));o.done=done;o.at=done?(rec.done&&rec.at||stampNow()):"";o.qty=done?r.q:null;o.updated=stampNow();return o;
+}
+function doneQ(r){var c=prec(r);return c.done?(c.qty!=null?c.qty:r.q):0}
+function renderPacked(){
+  var el=document.getElementById("packed");if(!el)return;
+  var rows=base().filter(function(r){return r.d.slice(0,4)===F.year}),cols=F.month==="all"?months():[F.month];
+  rows=rows.filter(function(r){return cols.indexOf(r.d.slice(0,7))>=0});
+  if(!rows.length){el.innerHTML='<div class="empty">조건에 맞는 데이터가 없습니다.</div>';return}
+  function agg(list,m){var a={q:0,d:0,left:0};list.forEach(function(r){if(m&&r.d.slice(0,7)!==m)return;a.q+=r.q;a.d+=doneQ(r);a.left+=Math.max(0,r.q-doneQ(r))});return a}
+  function pct(a){return a.q?(a.left?Math.min(99,Math.floor((a.q-a.left)/a.q*100)):100):0}
+  function cell(a){return a.q?'<td class="num pc'+(a.left?'':' full')+'"><b>'+nf(a.d)+'</b><small> / '+nf(a.q)+'</small></td>':'<td class="num">–</td>'}
+  function tail(a){return (cols.length>1?cell(a):'')+'<td class="num">'+(a.left?nf(a.left):'–')+'</td><td class="num"><span class="bar"><i style="width:'+pct(a)+'%"></i></span>'+pct(a)+'%</td>'}
+  function line(cls,name,list){return '<tr class="'+cls+'"><td>'+name+'</td>'+cols.map(function(m){return cell(agg(list,m))}).join("")+tail(agg(list))+'</tr>'}
+  var by={};rows.forEach(function(r){var k=r.p+"\u0001"+r.s+"\u0001"+r.dt;(by[k]=by[k]||[]).push(r)});
+  var keys=Object.keys(by).sort(function(a,b){return cmpRows(by[a][0],by[b][0])});
+  var all=agg(rows),cur=null;
+  var h='<p class="psum num">포장 완료 <b>'+nf(all.d)+'</b> / 예정 '+nf(all.q)+' · 남은 수량 <b>'+nf(all.left)+'</b> · '+pct(all)+'%</p><div class="tablewrap"><table><thead><tr><th>제품 / SKU</th>'+cols.map(function(m){return '<th>'+esc(fmtM(m))+'</th>'}).join("")+(cols.length>1?'<th>합계</th>':'')+'<th>남은 수량</th><th>진행률</th></tr></thead><tbody>';
+  keys.forEach(function(k){var list=by[k],r=list[0];
+    if(r.p!==cur){cur=r.p;h+=line("grp",'<span class="dot" style="background:'+colorOf(cur)+'"></span>'+esc(cur),rows.filter(function(x){return x.p===cur}))}
+    h+=line("",esc(r.s)+'<span class="tag">'+esc(r.dt)+'</span>',list);
+  });
+  el.innerHTML=h+line("tot","전체 합계",rows)+'</tbody></table></div>';
+}
+function dot(d){return d.replace(/-/g,".")}
+function chips(r){
+  var c=prec(r),h="";
+  if(c.done)h+='<span class="chip ok">포장완료</span>';
+  if(c.done&&c.qty!=null&&c.qty!==r.q)h+='<span class="chip wn">수량 변경 '+nf(c.qty)+'→'+nf(r.q)+'</span>';
+  return h;
+}
+function openDetail(r){
+  var id=rid(r),c=prec(r),last=document.activeElement;
+  var el=document.createElement("div");el.className="login-backdrop";
+  el.innerHTML='<div class="login-card dlg" role="dialog" aria-modal="true" aria-labelledby="pkT"><h2 id="pkT">'+esc(r.s)+'</h2>'+
+    '<dl><dt>제품</dt><dd>'+esc(r.p)+'</dd><dt>날짜</dt><dd>'+esc(dot(r.d))+' ('+wday(r.d)+')</dd><dt>보내는 곳 → 받는 곳</dt><dd>'+esc(r.src||"–")+' → '+esc(r.dt)+'</dd><dt>수량</dt><dd class="num">'+nf(r.q)+'</dd><dt>완료 시각</dt><dd class="num">'+esc(c.at||"–")+'</dd></dl>'+
+    '<label class="big"><input class="ck" type="checkbox" id="pkDone"'+(c.done?" checked":"")+'> 포장 완료</label>'+
+    '<label>작업자<input type="text" id="pkBy" maxlength="30" value="'+esc(c.by||"")+'"></label><label>메모<textarea id="pkMemo" rows="2" maxlength="300">'+esc(c.memo||"")+'</textarea></label>'+
+    '<div id="pkErr" class="msg err" hidden></div><div class="login-actions"><button class="btn" type="button" id="pkNo">닫기</button><button class="btn primary" type="button" id="pkOk">저장</button></div></div>';
+  document.body.appendChild(el);
+  if(!canPack()){el.querySelectorAll("input,textarea").forEach(function(i){i.disabled=true});el.querySelector("#pkOk").remove();el.querySelector("#pkErr").insertAdjacentHTML("beforebegin",'<p style="margin:0">체크와 입력은 포장관리자 또는 관리자 로그인 후 가능합니다.</p>')}
+  function close(){el.remove();document.removeEventListener("keydown",esckey);if(last&&document.contains(last))last.focus()}
+  function esckey(e){if(e.key==="Escape")close()}
+  document.addEventListener("keydown",esckey);
+  el.querySelector("#pkNo").onclick=close;
+  if(canPack())el.querySelector("#pkOk").onclick=function(){
+    var err=el.querySelector("#pkErr"),btn=this;
+    var o=withDone(c,r,el.querySelector("#pkDone").checked);
+    o.by=el.querySelector("#pkBy").value.trim();o.memo=el.querySelector("#pkMemo").value.trim();
+    btn.disabled=true;err.hidden=true;
+    save(id,o).then(close).catch(function(e){btn.disabled=false;err.hidden=false;err.textContent="저장하지 못했습니다. "+(e.message||"")});
+  };
+  el.querySelector(canPack()?"#pkDone":"#pkNo").focus();
+}
+function bindPack(root_){
+  var byId={};state.records.forEach(function(r){byId[rid(r)]=r});
+  root_.querySelectorAll("[data-id]").forEach(function(row){
+    var r=byId[row.getAttribute("data-id")],ck=row.querySelector(".ck");
+    row.onclick=function(e){if(e.target!==ck)openDetail(r)};
+    ck.onchange=function(){ck.disabled=true;save(rid(r),withDone(prec(r),r,ck.checked)).catch(function(e){ck.checked=!ck.checked;ck.disabled=false;syncBad=true;syncMsg="저장하지 못했습니다. "+(e.message||"");if(SYNC_URL)renderSync();else alert(syncMsg)})};
+  });
+}
 var pastOpen=false;
 function dayHtml(d,it){
   var t=sum(it),cls=d<today?" past":d===today?" today":"";
   var bd=d===today?'<span class="badge now">오늘</span>':d<today?'<span class="badge">지난 일정</span>':'<span class="badge">D-'+daysBetween(today,d)+'</span>';
-  return '<div class="day'+cls+'"><div class="dh"><b>'+esc(fmtD(d))+' '+bd+'</b><span class="tt num">합계 '+nf(t)+'</span></div>'+itemsHtml(it)+'</div>';
+  return '<div class="day'+cls+'"><div class="dh"><b>'+esc(fmtD(d))+' '+bd+'</b><span class="tt num">포장 '+doneN(it)+'/'+it.length+' · 합계 '+nf(t)+'</span></div>'+itemsHtml(packOnly?it.filter(function(r){return !prec(r).done}):it)+'</div>';
 }
+function doneN(it){return it.filter(function(r){return prec(r).done}).length}
 function itemsHtml(it){
-  return it.map(function(r){return '<div class="it"><span class="p"><i class="dot" style="background:'+colorOf(r.p)+'"></i>'+esc(r.p)+'</span><span class="s">'+esc(r.s)+'</span><span class="d">'+esc(r.dt)+(r.src?' · '+esc(r.src):'')+'</span><span class="q num">'+nf(r.q)+'</span></div>'}).join("");
+  return it.map(function(r){var c=prec(r);return '<div class="it pk'+(c.done?" done":"")+'" data-id="'+esc(rid(r))+'"><input class="ck" type="checkbox" aria-label="'+esc(r.s)+' 포장 완료"'+(c.done?" checked":"")+(canPack()?"":" disabled")+'><span class="p"><i class="dot" style="background:'+colorOf(r.p)+'"></i>'+esc(r.p)+'</span><span class="s"><button class="open-btn" type="button">'+esc(r.s)+'</button>'+chips(r)+'</span><span class="d">'+esc(r.dt)+(r.src?' · '+esc(r.src):'')+'</span><span class="q num">'+nf(r.q)+'</span></div>'}).join("");
 }
 function cmpRows(a,b){return (products().indexOf(a.p)-products().indexOf(b.p))||a.s.localeCompare(b.s,"ko")}
 function renderNext(){
@@ -392,7 +518,8 @@ function renderNext(){
   if(!next){el.innerHTML='<div class="nextbox"><div class="nh"><div><small>다음 입고</small><b>오늘 이후 예정된 입고가 없습니다</b></div></div></div>';return}
   var it=state.records.filter(function(r){return r.d===next}).sort(cmpRows);
   var bd=next===today?'<span class="badge now">오늘</span>':'<span class="badge now">D-'+daysBetween(today,next)+'</span>';
-  el.innerHTML='<div class="nextbox"><div class="nh"><div><small>다음 입고</small><b>'+esc(fmtD(next))+'</b> '+bd+'</div><div class="nt num">합계 '+nf(sum(it))+'</div></div>'+itemsHtml(it)+'</div>';
+  el.innerHTML='<div class="nextbox"><div class="nh"><div><small>다음 입고</small><b>'+esc(fmtD(next))+'</b> '+bd+'</div><div class="nt num">포장 '+doneN(it)+'/'+it.length+' · 합계 '+nf(sum(it))+'</div></div>'+itemsHtml(it)+'</div>';
+  bindPack(el);
 }
 function renderDays(){
   var rows=inMonth(base()).slice().sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:cmpRows(a,b)});
@@ -406,18 +533,19 @@ function renderDays(){
     h+='<details class="pastbox" id="pastBox"'+(pastOpen?' open':'')+'><summary>지난 입고 '+past.length+'일 · 합계 '+nf(pq)+' <span class="hint">(눌러서 펼치기)</span></summary><div class="days">'+past.map(function(d){return dayHtml(d,g[d])}).join("")+'</div></details>';
   }
   el.innerHTML=h;
+  bindPack(el);
   var pb=document.getElementById("pastBox");
   if(pb)pb.addEventListener("toggle",function(){pastOpen=pb.open});
 }
 function update(keepFocus){
   if(!keepFocus)renderFilters();
   else{var el=document.getElementById("filters");el.querySelectorAll("[data-m]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-m")===F.month))})}
-  renderNext();renderKpis();renderChart();renderMatrix();renderDays();
+  renderNext();renderKpis();renderChart();renderMatrix();renderPacked();renderDays();
 }
 
 /* ---------- upload & publish ---------- */
 function showUpload(){
-  if(!canEdit){showLogin();return}
+  if(!canEdit){if(!canPack())showLogin();return}
   var slot=document.getElementById("uploadSlot");
   slot.innerHTML='<div class="upload"><div class="row" style="justify-content:space-between"><b>엑셀 파일 업로드</b><button class="btn" id="upClose" type="button">닫기</button></div>'+
     '<p>생산계획 입력용 파일(.xlsx)을 올리면 각 제품 시트의 \'입고\' 열(입고 · 감자밭 등)에서 날짜별 수량을 읽습니다. 수식으로 계산되는 열과 합계 열은 제외됩니다.</p>'+
@@ -509,7 +637,8 @@ async function publish(){
 
 /* ---------- boot ---------- */
 try{if(STANDALONE){var ls=JSON.parse(localStorage.getItem(LSKEY)||"null");if(ls&&ls.records&&ls.meta&&String(ls.meta.updated)>String((state.meta||{}).updated||""))state=ls}}catch(e){}
-ensureYear();shell();renderStamp();update();
+ensureYear();shell();renderStamp();update();renderSync();pull();
+if(SYNC_URL)setInterval(function(){if(!document.hidden&&!document.querySelector(".dlg"))pull()},60000);
 renderMode();
 var mq=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");
 if(mq&&mq.addEventListener)mq.addEventListener("change",function(){renderChart()});
